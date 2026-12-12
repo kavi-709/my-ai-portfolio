@@ -1,1 +1,2 @@
-# my-ai-portfolio
+#name: kaviyarasan.s
+#department: EEE
